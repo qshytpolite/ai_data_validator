@@ -1,0 +1,54 @@
+# .gitignore for ai-data-validator project
+
+### Python ###
+venv/
+*.py[cod]
+__pycache__/
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.python-version
+
+
+### Environment ###
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+secrets.txt
+
+### IDE ###
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+### System ###
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+### Local Dev ###
+local_settings.py
+*.bak

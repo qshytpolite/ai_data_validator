@@ -1,0 +1,293 @@
+[
+  {
+    "validator_type": "completeness",
+    "check_name": "required_columns",
+    "result": {
+      "required_columns": [
+        "user_id",
+        "conversation_id",
+        "timestamp",
+        "user_message",
+        "agent_response"
+      ],
+      "missing_columns": [],
+      "present_columns": [
+        "user_id",
+        "conversation_id",
+        "timestamp",
+        "user_message",
+        "agent_response"
+      ],
+      "coverage_ratio": 1.0,
+      "status": "PASS"
+    },
+    "timestamp": "2025-11-20T13:18:43.246639"
+  },
+  {
+    "validator_type": "completeness",
+    "check_name": "missing_values",
+    "result": {
+      "user_id": {
+        "null_count": "0",
+        "completeness_ratio": 1.0,
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "conversation_id": {
+        "null_count": "0",
+        "completeness_ratio": 1.0,
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "timestamp": {
+        "null_count": "0",
+        "completeness_ratio": 1.0,
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "user_message": {
+        "null_count": "11",
+        "completeness_ratio": 0.989,
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "agent_response": {
+        "null_count": "0",
+        "completeness_ratio": 1.0,
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "response_length": {
+        "null_count": "0",
+        "completeness_ratio": 1.0,
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "sentiment_score": {
+        "null_count": "11",
+        "completeness_ratio": 0.989,
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "intent_category": {
+        "null_count": "0",
+        "completeness_ratio": 1.0,
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "success_flag": {
+        "null_count": "0",
+        "completeness_ratio": 1.0,
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "processing_time": {
+        "null_count": "0",
+        "completeness_ratio": 1.0,
+        "status": "PASS",
+        "threshold": 0.95
+      }
+    },
+    "timestamp": "2025-11-20T13:18:43.249570"
+  },
+  {
+    "validator_type": "completeness",
+    "check_name": "empty_records",
+    "result": {
+      "empty_records": "0",
+      "total_records": 1000,
+      "empty_ratio": 0.0,
+      "status": "PASS",
+      "threshold": 0.01
+    },
+    "timestamp": "2025-11-20T13:18:43.251041"
+  },
+  {
+    "validator_type": "format",
+    "check_name": "data_types",
+    "result": {
+      "user_id": {
+        "expected_type": "int64",
+        "actual_type": "object",
+        "status": "FAIL"
+      },
+      "conversation_id": {
+        "expected_type": "int64",
+        "actual_type": "int64",
+        "status": "PASS"
+      },
+      "timestamp": {
+        "expected_type": "datetime64[ns]",
+        "actual_type": "datetime64[ns]",
+        "status": "PASS"
+      },
+      "user_message": {
+        "expected_type": "text",
+        "actual_type": "object",
+        "status": "PASS"
+      },
+      "agent_response": {
+        "expected_type": "text",
+        "actual_type": "object",
+        "status": "PASS"
+      },
+      "response_length": {
+        "expected_type": "numeric",
+        "actual_type": "int64",
+        "status": "PASS"
+      },
+      "sentiment_score": {
+        "expected_type": "numeric",
+        "actual_type": "float64",
+        "status": "PASS"
+      },
+      "intent_category": {
+        "expected_type": "categorical",
+        "actual_type": "object",
+        "status": "FAIL"
+      },
+      "success_flag": {
+        "expected_type": "numeric",
+        "actual_type": "int64",
+        "status": "PASS"
+      },
+      "processing_time": {
+        "expected_type": "numeric",
+        "actual_type": "float64",
+        "status": "PASS"
+      }
+    },
+    "timestamp": "2025-11-20T13:18:43.251746"
+  },
+  {
+    "validator_type": "consistency",
+    "check_name": "value_ranges",
+    "result": {
+      "response_length": {
+        "expected_min": 1,
+        "expected_max": 1000,
+        "actual_min": "-1",
+        "actual_max": "499",
+        "in_range_ratio": 0.995,
+        "out_of_range_count": "5",
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "sentiment_score": {
+        "expected_min": -5,
+        "expected_max": 5,
+        "actual_min": -3.351610516904678,
+        "actual_max": 3.1048674284667217,
+        "in_range_ratio": 1.0,
+        "out_of_range_count": "0",
+        "status": "PASS",
+        "threshold": 0.95
+      },
+      "processing_time": {
+        "expected_min": 0,
+        "expected_max": 60,
+        "actual_min": 0.00037309113841183715,
+        "actual_max": 1000.0,
+        "in_range_ratio": 0.999,
+        "out_of_range_count": "1",
+        "status": "PASS",
+        "threshold": 0.95
+      }
+    },
+    "timestamp": "2025-11-20T13:18:43.255504"
+  },
+  {
+    "validator_type": "consistency",
+    "check_name": "categorical_values",
+    "result": {
+      "intent_category": {
+        "allowed_values": [
+          "greeting",
+          "question",
+          "complaint",
+          "feedback",
+          "unknown"
+        ],
+        "valid_ratio": 0.994,
+        "invalid_values": [
+          "invalid_category"
+        ],
+        "invalid_count": "6",
+        "status": "PASS",
+        "threshold": 0.95
+      }
+    },
+    "timestamp": "2025-11-20T13:18:43.318896"
+  },
+  {
+    "validator_type": "quality",
+    "check_name": "class_balance",
+    "result": {
+      "class_distribution": {
+        "greeting": 0.214,
+        "complaint": 0.204,
+        "unknown": 0.197,
+        "feedback": 0.194,
+        "question": 0.185,
+        "invalid_category": 0.006
+      },
+      "imbalance_ratio": 35.666666666666664,
+      "total_samples": "1000",
+      "status": "WARNING",
+      "threshold": 10
+    },
+    "timestamp": "2025-11-20T13:18:43.320621"
+  },
+  {
+    "validator_type": "quality",
+    "check_name": "feature_correlation",
+    "result": {
+      "high_correlation_threshold": 0.9,
+      "highly_correlated_pairs": [],
+      "status": "PASS"
+    },
+    "timestamp": "2025-11-20T13:18:43.370466"
+  },
+  {
+    "validator_type": "quality",
+    "check_name": "outliers",
+    "result": {
+      "conversation_id": {
+        "outlier_ratio": 0.0,
+        "outlier_count": "0",
+        "method": "iqr",
+        "status": "PASS",
+        "threshold": 0.05
+      },
+      "response_length": {
+        "outlier_ratio": 0.0,
+        "outlier_count": "0",
+        "method": "iqr",
+        "status": "PASS",
+        "threshold": 0.05
+      },
+      "sentiment_score": {
+        "outlier_ratio": 0.008088978766430738,
+        "outlier_count": "8",
+        "method": "iqr",
+        "status": "PASS",
+        "threshold": 0.05
+      },
+      "success_flag": {
+        "outlier_ratio": 0.193,
+        "outlier_count": "193",
+        "method": "iqr",
+        "status": "WARNING",
+        "threshold": 0.05
+      },
+      "processing_time": {
+        "outlier_ratio": 0.043,
+        "outlier_count": "43",
+        "method": "iqr",
+        "status": "PASS",
+        "threshold": 0.05
+      }
+    },
+    "timestamp": "2025-11-20T13:18:43.412975"
+  }
+]

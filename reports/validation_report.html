@@ -1,0 +1,74 @@
+
+        <html>
+        <head>
+            <title>Data Validation Report</title>
+            <style>
+                table { border-collapse: collapse; width: 100%; }
+                th, td { border: 1px solid black; padding: 8px; text-align: left; }
+                th { background-color: #f2f2f2; }
+                .PASS { background-color: #90EE90; }
+                .FAIL { background-color: #FFB6C1; }
+                .WARNING { background-color: #FFD700; }
+            </style>
+        </head>
+        <body>
+            <h1>Data Validation Report</h1>
+            <table border="1" class="dataframe validation-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Validator Type</th>
+      <th>Check Name</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>completeness</td>
+      <td>required_columns</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>completeness</td>
+      <td>missing_values</td>
+      <td>UNKNOWN</td>
+    </tr>
+    <tr>
+      <td>completeness</td>
+      <td>empty_records</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>format</td>
+      <td>data_types</td>
+      <td>UNKNOWN</td>
+    </tr>
+    <tr>
+      <td>consistency</td>
+      <td>value_ranges</td>
+      <td>UNKNOWN</td>
+    </tr>
+    <tr>
+      <td>consistency</td>
+      <td>categorical_values</td>
+      <td>UNKNOWN</td>
+    </tr>
+    <tr>
+      <td>quality</td>
+      <td>class_balance</td>
+      <td>WARNING</td>
+    </tr>
+    <tr>
+      <td>quality</td>
+      <td>feature_correlation</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>quality</td>
+      <td>outliers</td>
+      <td>UNKNOWN</td>
+    </tr>
+  </tbody>
+</table>
+        </body>
+        </html>
+        
